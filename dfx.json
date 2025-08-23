@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "canisters": {
+    "backend": {
+      "type": "custom",
+      "candid": "icp/canisters/backend/backend.did",
+      "build": "cargo build --manifest-path icp/canisters/backend/Cargo.toml --target wasm32-unknown-unknown --release",
+      "wasm": "target/wasm32-unknown-unknown/release/backend.wasm"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env"
+}
