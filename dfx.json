@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "dfx": "0.20.0",
+  "canisters": {
+    "rust_backend": {
+      "type": "rust",
+      "package": "rust_backend",
+      "candid": "src/rust_backend/rust_backend.did",
+      "wasm": "target/wasm32-unknown-unknown/release/rust_backend.wasm"
+    },
+    "frontend": {
+      "type": "assets",
+      "source": "frontend/dist"
+    }
+  },
+  "defaults": {
+    "build": {
+      "packtool": ""
+    }
+  },
+  "networks": {
+    "local": {
+      "bind": "127.0.0.1:4943"
+    }
+  },
+  "output_env_file": ".env"
+}
