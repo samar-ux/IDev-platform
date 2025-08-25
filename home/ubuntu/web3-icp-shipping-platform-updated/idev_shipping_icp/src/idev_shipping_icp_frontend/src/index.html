@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDEV - منصة الشحن والتوصيل</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <span class="logo-text">IDEV</span>
+                    <span class="logo-subtitle">منصة الشحن والتوصيل</span>
+                </div>
+            </div>
+            <div class="nav-right">
+                <div class="nav-menu">
+                    <button class="nav-btn home-btn">الرئيسية</button>
+                    <button class="nav-btn store-btn">لوحة المتجر</button>
+                    <button class="nav-btn driver-btn">لوحة السائق</button>
+                    <button class="nav-btn track-btn">تتبع الشحنة</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <button class="sidebar-btn home-sidebar">الرئيسية</button>
+            <button class="sidebar-btn store-sidebar">لوحة المتجر</button>
+            <button class="sidebar-btn driver-sidebar">لوحة السائق</button>
+            <button class="sidebar-btn track-sidebar">تتبع الشحنة</button>
+            <button class="sidebar-btn returns-sidebar">إدارة المرتجعات</button>
+            <button class="sidebar-btn shipping-sidebar">تنسيق الشحن</button>
+            <button class="sidebar-btn settings-sidebar">الإعدادات</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+            <div class="welcome-content">
+                <div class="avatar-container">
+                    <div class="avatar-circle">
+                        <div class="avatar-image">
+                            <div class="developer-avatar">
+                                <div class="avatar-face">👨‍💻</div>
+                                <div class="avatar-name">Mr. Dev</div>
+                                <div class="avatar-subtitle">Shipping and Delivery Expert</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="welcome-icons">
+                    <div class="icon-item">🚚</div>
+                    <div class="icon-item">🌐</div>
+                    <div class="icon-item">⚡</div>
+                </div>
+
+                <div class="welcome-text">
+                    <h1>تقنية Web3 و ICP</h1>
+                    <p>للحصول على أفضل تجربة لامركزية</p>
+                </div>
+
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                </div>
+
+                <button class="skip-btn" onclick="skipWelcome()">تخطي</button>
+            </div>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard" id="dashboard" style="display: none;">
+            <!-- Status Bar -->
+            <div class="status-bar">
+                <div class="status-text">Decentralized shipping powered by Web3 & Internet Computer Protocol</div>
+                <div class="status-time">8/24/2025 📅 AM 6:07:07 🕕</div>
+            </div>
+
+            <!-- Platform Status -->
+            <div class="platform-status">
+                <div class="status-item">
+                    <span class="status-label">Blockchain: Secured</span>
+                    <span class="status-indicator secured">🔒</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">ICP: Connected</span>
+                    <span class="status-indicator connected">🌐</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Web3: Disconnected</span>
+                    <span class="status-indicator disconnected">⚠️</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Platform Status: Operational</span>
+                    <span class="status-indicator operational">🟢</span>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card revenue">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-content">
+                        <div class="stat-value">$0.00</div>
+                        <div class="stat-label">total_revenue</div>
+                        <div class="stat-change positive">15%↗</div>
+                    </div>
+                </div>
+                <div class="stat-card stores">
+                    <div class="stat-icon">🏪</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">المتاجر المسجلة</div>
+                        <div class="stat-change positive">8%↗</div>
+                    </div>
+                </div>
+                <div class="stat-card drivers">
+                    <div class="stat-icon">🚚</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">السائقين النشطين</div>
+                        <div class="stat-change positive">5%↗</div>
+                    </div>
+                </div>
+                <div class="stat-card shipments">
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">إجمالي الشحنات</div>
+                        <div class="stat-change positive">12%↗</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Sections -->
+            <div class="action-sections">
+                <div class="action-section">
+                    <h3>Notifications 🔔</h3>
+                    <div class="notification-content">
+                        <div class="no-notifications">
+                            <div class="notification-icon">🔔</div>
+                            <p>No notifications</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="action-section">
+                    <h3>Quick Actions ⚡</h3>
+                    <div class="quick-actions">
+                        <div class="quick-action">
+                            <div class="action-icon">🚚</div>
+                            <div class="action-content">
+                                <h4>Driver Dashboard</h4>
+                                <p>Manage deliveries and earnings</p>
+                            </div>
+                        </div>
+                        <div class="quick-action">
+                            <div class="action-icon">🔍</div>
+                            <div class="action-content">
+                                <h4>Track Package</h4>
+                                <p>Real-time tracking with blockchain verification</p>
+                            </div>
+                        </div>
+                        <div class="quick-action">
+                            <div class="action-icon">➕</div>
+                            <div class="action-content">
+                                <h4>Create Shipment</h4>
+                                <p>Start a new shipment with Web3 integration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Platform Features -->
+            <div class="platform-features">
+                <h3>Platform Features 🔧</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🔗</div>
+                        <div class="feature-content">
+                            <h4>Blockchain Integration</h4>
+                            <p>Secure and transparent shipping records</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <div class="feature-content">
+                            <h4>Real-time Tracking</h4>
+                            <p>Live updates with GPS and blockchain verification</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💰</div>
+                        <div class="feature-content">
+                            <h4>Smart Payments</h4>
+                            <p>Automated payments with cryptocurrency support</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🛡️</div>
+                        <div class="feature-content">
+                            <h4>Decentralized Security</h4>
+                            <p>Enhanced security through Web3 protocols</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="skip-btn-dashboard" onclick="showWelcome()">تخطي</button>
+        </div>
+    </main>
+
+    <!-- Settings Panel -->
+    <div class="settings-panel" id="settingsPanel">
+        <button class="settings-btn">Settings ⚙️</button>
+        <button class="wallet-btn">Connect Wallet 🔗</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>Made with Manus 🚀</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
